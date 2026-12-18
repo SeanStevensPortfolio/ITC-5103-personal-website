@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Review Page</title>
+  <link rel="stylesheet" href="restomain.css">
+  <script src="resto-interactions.js" defer></script>
+</head>
+<body data-page="resto">
+  <header>
+    <div class="brand">
+      <img src="images/Logo.jpg" alt="Jinks logo">
+      <h1>Jinks</h1>
+    </div>
+    <nav>
+      <a href="index.html" aria-current="page">Homepage</a>
+      <a href="#">Movies</a>
+      <a href="#">Books</a>
+      <a href="seasonal.html">Seasonal Menus</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Restaurant Review Page</h1>
+    <div class="page-search">
+      <label for="restaurant-search">Search restaurants</label>
+      <input id="restaurant-search" type="search" placeholder="Search restaurants">
+    </div>
+    <section class="restaurant-list" aria-live="polite"></section>
+  </main> 
+
+  <footer>
+    <a href="#">FAQ</a>
+    <a href="#">Contact us</a>
+  </footer>
+</body>
+</html>
