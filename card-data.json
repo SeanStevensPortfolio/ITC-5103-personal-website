@@ -1,0 +1,70 @@
+{
+  "resto": [
+    {
+      "id": "resto-1",
+      "title": "Restaurant name",
+      "location": "City, Province",
+      "comment": "Your review goes here.",
+      "rating": 0,
+      "image": ""
+    },
+    {
+      "id": "resto-2",
+      "title": "Restaurant name",
+      "location": "City, Province",
+      "comment": "Your review goes here.",
+      "rating": 0,
+      "image": ""
+    },
+    {
+      "id": "resto-3",
+      "title": "Restaurant name",
+      "location": "City, Province",
+      "comment": "Your review goes here.",
+      "rating": 0,
+      "image": ""
+    },
+    {
+      "id": "resto-4",
+      "title": "Restaurant name",
+      "location": "City, Province",
+      "comment": "Your review goes here.",
+      "rating": 0,
+      "image": ""
+    }
+  ],
+  "seasonal": [
+    {
+      "id": "seasonal-1",
+      "title": "Summer Menu",
+      "restaurant": "Restaurant 1",
+      "comment": "Fresh asparagus, herb-roasted chicken, and a bright lemon tart made with seasonal ingredients.",
+      "rating": 0,
+      "image": ""
+    },
+    {
+      "id": "seasonal-2",
+      "title": "Fall Menu",
+      "restaurant": "Restaurant 2",
+      "comment": "Fresh asparagus, herb-roasted chicken, and a bright lemon tart made with seasonal ingredients.",
+      "rating": 0,
+      "image": ""
+    },
+    {
+      "id": "seasonal-3",
+      "title": "Winter Menu",
+      "restaurant": "Restaurant 3",
+      "comment": "Fresh asparagus, herb-roasted chicken, and a bright lemon tart made with seasonal ingredients.",
+      "rating": 0,
+      "image": ""
+    },
+    {
+      "id": "seasonal-4",
+      "title": "Spring Menu",
+      "restaurant": "Restaurant 4",
+      "comment": "Fresh asparagus, herb-roasted chicken, and a bright lemon tart made with seasonal ingredients.",
+      "rating": 0,
+      "image": ""
+    }
+  ]
+}
